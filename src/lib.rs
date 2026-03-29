@@ -1,4 +1,5 @@
-use crate::turtler::{canvas::{Canvas, Pixel}, terminal::{Renderer, get_terminal_size}};
+use canvas::{Canvas, Pixel};
+use terminal::{Renderer, get_terminal_size};
 
 mod terminal;
 mod canvas;

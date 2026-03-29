@@ -1,7 +1,7 @@
 use std::{io::{self, Write}, mem, os::windows::raw::HANDLE};
 use std::ptr;
 
-use crate::turtler::canvas::Canvas;
+use crate::canvas::Canvas;
 
 #[repr(C)]
 struct Coord { x: i16, y: i16 }
